@@ -1,27 +1,26 @@
 Welcome to the vsmlib wiki!
+Current and planned functionality
 
-# Current and planned functionality
+# Reading in pre-trained vectors
 
-## Reading in pre-trained vectors
-
-### Supported formats
+## Supported formats
 * word2vec .bin format
 * GloVe plain-text vectors
 * SVD
 * sparse vectors
 
-### TBD Downloadable vectors:
+## TBD Downloadable vectors:
 * araneum+wiki SVD vectors + ref to paper to cite for them
 * Russian SVD vectors
 * 4 types of syntactic vectors
 
-## Training your own vectors
+# Training your own vectors
 
-### TBD Pre-processing text for training vectors
+## TBD Pre-processing text for training vectors
 * put in the old scripts for Russian + ref to paper to cite
 * sentence boundaries options
 
-### TBD Training vectors
+## TBD Training vectors
 * running classic word2vec from vsmlib (?)
 * svd vectors?
 * 4 types of syntactic vectors + ref to paper to cite
