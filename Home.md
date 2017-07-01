@@ -29,6 +29,7 @@ Current and planned functionality
 # Doing stuff with vectors
 * get similarity between two words
 * outputting n top similar neighbors with similarity ranks
+(see if possible to do this part in C to speed it up)
 * 6 analogy methods + refs to papers
 * using BATS and google test sets + BATS ref
 * correlation with human judgements (built-in wordsim535 and simlex999, + refs to papers)
